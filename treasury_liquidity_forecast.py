@@ -68,6 +68,7 @@ def analyse_treasury_liquidity_forecast():
         "Method: direct-method cash flow (receipts less payments), cumulative closing balance from the stated opening balance.",
     ]
 
+    summary = summary.rename(columns={'closing_balance': 'closing_liquidity_aed', 'net_cash_flow': 'net_liquidity_flow_aed'})
     return metrics, summary, notes
 
 
